@@ -1,0 +1,13 @@
+curl http://localhost:3000/health
+
+###
+
+curl -X POST http://localhost:3000/api/email/send \
+  -H "x-api-key: kc_password_123" \
+  -H "Content-Type: application/json" \
+  -d '{"to":{"email":"ayuflorensia88@gmail.com"},"subject":"Test Reza EMail","html":"<p>Hi</p>"}'
+
+###
+
+curl -H "x-api-key: kc_password_123" \
+  http://localhost:3000/api/email/status/f502a92e-609c-4a5b-bd75-990c4b1edf0b
